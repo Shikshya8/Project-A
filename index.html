@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="container header-flex">
+      <a href="#" class="logo">Recipe<span>Finder</span></a>
+    <nav class="navbar"></nav>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Recipes</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Saved Recipes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="container hero-content">
+      <h1>Find Your Recipe Here</h1>
+      <p>Search over thousands of recipes by name, ingredient, or preparation time.</p>
+      
+    <div class="search-input-group">
+          <input type="text" placeholder="Search by name or ingredient...">
+          <button type="submit" class="btn btn-search">Search</button>
+        </div>
+      
+    </div>
+  </section>
+
+  <main class="container main-layout">
+    
+    <aside class="sidebar-filters">
+      <h3>Filter Recipes</h3>
+      
+      <div class="filter-group">
+        <h4>Max Cooking Time</h4>
+        <label><input type="radio" name="time" checked> Any time</label>
+        <label><input type="radio" name="time"> Under 20 mins</label>
+        <label><input type="radio" name="time"> Under 45 mins</label>
+        <label><input type="radio" name="time"> Under 1 hour</label>
+      </div>
+ 
+      <div class="filter-group">
+        <h4>Categories</h4>
+        <label><input type="checkbox" checked> Breakfast</label>
+        <label><input type="checkbox" checked> Lunch</label>
+        <label><input type="checkbox" checked> Dinner</label>
+        <label><input type="checkbox"> Desserts</label>
+      </div>
+    </aside>
+
+    <section class="recipe-results">
+      <h2>Latest Recipes</h2>
+      <div class="recipe-grid">
+        
+        <article class="recipe-card">
+          <img src="avo.jpg" alt="Classic Avocado Toast" class="recipe-card-img">
+          <div class="recipe-info">
+            <span class="recipe-tag">Breakfast</span>
+            <h3>Classic Avocado Toast</h3>
+            <div class="recipe-meta">
+              <span>⏱ 15 mins</span>
+              <span>🔥 240 kcal</span>
+            </div>
+            <a href="#" class="btn btn-card">View Recipe</a>
+          </div>
+        </article>
+
+        <article class="recipe-card">
+          <img src="soup.jpg" alt="Creamy Tomato Soup" class="recipe-card-img">
+          <div class="recipe-info">
+            <span class="recipe-tag">Lunch</span>
+            <h3>Creamy Tomato Soup</h3>
+            <div class="recipe-meta">
+              <span>⏱ 30 mins</span>
+              <span>🔥 310 kcal</span>
+            </div>
+            <a href="#" class="btn btn-card">View Recipe</a>
+          </div>
+        </article>
+
+        <article class="recipe-card">
+          <img src="pasta.jpg" alt="Garlic Shrimp Pasta" class="recipe-card-img">
+          <div class="recipe-info">
+            <span class="recipe-tag">Dinner</span>
+            <h3>Garlic Shrimp Pasta</h3>
+            <div class="recipe-meta">
+              <span>⏱ 25 mins</span>
+              <span>🔥 450 kcal</span>
+            </div>
+            <a href="#" class="btn btn-card">View Recipe</a>
+          </div>
+        </article>
+
+        <article class="recipe-card">
+          <img src="dessert.jpg" alt="Berry Cheese Cake" class="recipe-card-img">
+          <div class="recipe-info">
+            <span class="recipe-tag">Desserts</span>
+            <h3>Berry Cheese Cake</h3>
+            <div class="recipe-meta">
+              <span>⏱ 45 mins</span>
+              <span>🔥 520 kcal</span>
+            </div>
+            <a href="#" class="btn btn-card">View Recipe</a>
+          </div>
+        </article>
+
+        <footer class="main-footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Recipe Finder. Practice project for layout design.</p>
+    </div>
+  </footer>
